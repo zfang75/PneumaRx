@@ -28,7 +28,7 @@ A healthcare text-to-SQL query can run without errors and still answer a differe
 | `src/pneuma_seeker/services/core/intent/`, `src/pneuma_seeker/shared/schemas/core/intent_spec.py`, `experiments/figure2/`, `tests/services/core/intent/`, most of `scripts/` | Task understanding, IntentSpec, clinical code grounding, evaluation scripts | Ziming Fang |
 | `experiments/figure3/` | Query planning and execution (QueryPlan, ExecutionResult) | Xiaofeng Cai |
 
-Team: Faith Lucy Kirabo, Xiaofeng Cai, Jiaying Zhong, Ziming Fang. Supervisor: Utku Pamuksuz. Partner: The Pneuma Project. Built as an MS in Applied Data Science at the University of Chicago.
+Team: Faith Lucy Kirabo, Xiaofeng Cai, Jiaying Zhong, Ziming Fang. Supervisor: Utku Pamuksuz. Partner: The Pneuma Project. From MS in Applied Data Science at the University of Chicago.
 
 ## Data
 
